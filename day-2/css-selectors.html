@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+
+    <style>
+
+        /* 1. UNIVERSAL SELECTOR */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f8ff;
+            margin: 20px;
+        }
+
+        /* 2. ELEMENT SELECTOR */
+        p {
+            color: #444444;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* 3. ID SELECTOR */
+        #main-heading {
+            color: darkblue;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        /* 4. CLASS SELECTOR */
+        .course-box {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+        /* 5. GROUPING SELECTOR */
+        h1, p {
+            font-family: Arial, sans-serif;
+        }
+
+        /* 6. DESCENDANT SELECTOR */
+        div p {
+            color: darkgreen;
+        }
+
+        /* 7. CHILD SELECTOR */
+        div > p {
+            background-color: #e6ffe6;
+            padding: 8px;
+        }
+
+        /* 8. ADJACENT SIBLING SELECTOR */
+        h2 + p {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* 9. GENERAL SIBLING SELECTOR */
+        h2 ~ p {
+            text-decoration: underline;
+        }
+
+        /* 10. ATTRIBUTE SELECTOR */
+        input[type="text"] {
+            background-color: #fffacd;
+            border: 2px solid orange;
+            padding: 8px;
+        }
+
+        /* 11. PSEUDO-CLASS SELECTORS */
+
+        /* Hover */
+        button:hover {
+            background-color: darkblue;
+            color: white;
+            cursor: pointer;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        /* Focus */
+        input:focus {
+            outline: 3px solid lightblue;
+            background-color: white;
+        }
+
+        /* First child */
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Last child */
+        li:last-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Nth child */
+        li:nth-child(2) {
+            background-color: lightyellow;
+        }
+
+        /* 12. PSEUDO-ELEMENT SELECTORS */
+
+        /* First letter */
+        .description::first-letter {
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* First line */
+        .description::first-line {
+            font-weight: bold;
+            color: purple;
+        }
+
+        /* Before */
+        .course-title::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After */
+        .course-title::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Additional styling */
+        input, select, textarea {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+            border: 1px solid gray;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- COURSE HEADING -->
+
+    <h1 id="main-heading">COURSE INFORMATION</h1>
+
+    <center>
+        <p>Welcome to our Course Information Webpage</p>
+    </center>
+
+    <hr>
+
+    <!-- COURSE DESCRIPTIONS -->
+
+    <h2>About Our Courses</h2>
+
+    <p class="description">
+        We provide different programming courses for students.
+        These courses help students improve their technical skills.
+    </p>
+
+    <div class="course-box">
+
+        <h3 class="course-title">HTML Course</h3>
+
+        <p>
+            HTML is used to create the structure of webpages.
+        </p>
+
+        <div>
+            <p>
+                HTML helps us create headings, paragraphs, images and links.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="course-box">
+
+        <h3 class="course-title">CSS Course</h3>
+
+        <p>
+            CSS is used to style and design webpages.
+        </p>
+
+    </div>
+
+    <div class="course-box">
+
+        <h3 class="course-title">JavaScript Course</h3>
+
+        <p>
+            JavaScript is used to add functionality to webpages.
+        </p>
+
+    </div>
+
+    <hr>
+
+    <!-- COURSE LIST -->
+
+    <h2>Available Courses</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+    </ul>
+
+    <hr>
+
+    <!-- STUDENT DETAILS -->
+
+    <h2>Student Details</h2>
+
+    <div class="course-box">
+
+        <p><b>Student Name:</b> Sneha Varshitha</p>
+
+        <p><b>Department:</b> Artificial Intelligence and Data Science</p>
+
+        <p><b>College:</b> SRGEC</p>
+
+    </div>
+
+    <hr>
+
+    <!-- REGISTRATION FORM -->
+
+    <h2>Course Registration Form</h2>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Enter Your Details</legend>
+
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email">
+            <br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter phone number">
+            <br><br>
+
+            <label for="course">Select Course:</label>
+
+            <select id="course" name="course">
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>Python</option>
+                <option>Java</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Register</button>
+
+            <button type="reset">Clear</button>
+
+        </fieldset>
+
+    </form>
+
+    <hr>
+
+    <!-- LINKS -->
+
+    <h2>Useful Links</h2>
+
+    <p>
+        Visit
+        <a href="https://www.w3schools.com/html/">
+            HTML Tutorials
+        </a>
+        to learn HTML.
+    </p>
+
+    <p>
+        Visit
+        <a href="https://www.w3schools.com/css/">
+            CSS Tutorials
+        </a>
+        to learn CSS.
+    </p>
+
+    <hr>
+
+    <center>
+        <h3>Thank You!</h3>
+        <p>Keep Learning and Improving Your Skills.</p>
+    </center>
+
+</body>
+</html>
