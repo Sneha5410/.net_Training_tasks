@@ -1,0 +1,117 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+.header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    color: #1d4ed8;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 10px;
+}
+
+/* Output Items */
+.output-item {
+    background-color: #eff6ff;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.output-item strong {
+    color: #1e40af;
+}
+
+/* Array Results */
+.array-result {
+    background-color: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 12px;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.array-result h3 {
+    color: #172554;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* Console Card */
+.console-card {
+    background-color: #172554;
+    color: white;
+}
+
+.console-card h2 {
+    color: #93c5fd;
+    border-color: #475569;
+}
+
+.console-card p {
+    line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 17px;
+    }
+}
