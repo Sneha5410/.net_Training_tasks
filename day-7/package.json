@@ -1,0 +1,19 @@
+{
+  "name": "typescript-oop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript examples for inheritance and runtime polymorphism",
+  "scripts": {
+    "build": "tsc",
+    "single": "node dist/inheritance/single.js",
+    "multilevel": "node dist/inheritance/multilevel.js",
+    "hierarchical": "node dist/inheritance/hierarchical.js",
+    "multiple": "node dist/inheritance/multiple.js",
+    "hybrid": "node dist/inheritance/hybrid.js",
+    "polymorphism": "node dist/polymorphism/method-overriding.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.13.10"
+  }
+}
